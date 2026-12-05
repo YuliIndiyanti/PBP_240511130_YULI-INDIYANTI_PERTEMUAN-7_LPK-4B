@@ -18,7 +18,12 @@ lpk-4b/
 ├── routes/
 │   └── items.js
 └── Screenshots/
-    └── README.md
+    ├── POST.png
+    ├── GET all.png
+    ├── GET by ID.png
+    ├── PUT.png
+    ├── DELETE.png
+    └── MongoDB Atlas.png
 ```
 
 ## Cara Instalasi & Menjalankan
